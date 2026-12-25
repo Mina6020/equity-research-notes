@@ -1,5 +1,14 @@
 # Equity Research Notes
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+Shopify example from the research collection. See Shopify.md for assumptions and sources.
+
+[Calculation code](analysis.py)
+
+
 Independent educational company research using public disclosures. Each note frames a business question, reviews financial evidence, shows valuation sensitivities and identifies what could change the view.
 
 ## Research notes
